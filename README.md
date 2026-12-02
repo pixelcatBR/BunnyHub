@@ -1,4 +1,4 @@
-🐰 BunnyHub
+# 🐰 BunnyHub
 
 A simple web-based server manager.
 
@@ -6,7 +6,7 @@ BunnyHub is a lightweight web interface designed to start and stop local servers
 
 Manage your self-hosted services from a browser, without needing to access the terminal every time.
 
-✨ Features
+# ✨ Features
 
 - Web Interface: Control your servers through a browser.
 - Manual Mapping: Register executables and server commands manually.
@@ -14,7 +14,7 @@ Manage your self-hosted services from a browser, without needing to access the t
 - Lightweight: Designed to run on low-resource devices.
 - Self-hosted: Run BunnyHub on your own machine or home server.
 
-⚙️ How it works
+# ⚙️ How it works
 
 1. Register a server manually.
 2. Configure its startup command.
@@ -23,16 +23,16 @@ Manage your self-hosted services from a browser, without needing to access the t
 
 BunnyHub is designed for long-running applications, such as web servers and other self-hosted services.
 
-🎯 Project Goals
+# 🎯 Project Goals
 
 BunnyHub aims to make local server management simple and accessible, especially on small devices and home servers.
 
-📌 Status
+# 📌 Status
 
 Early development.
 
 Features and documentation may change as the project evolves.
 
-📄 License
+# 📄 License
 
 MIT
