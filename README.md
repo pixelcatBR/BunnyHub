@@ -33,6 +33,6 @@ Early development.
 
 Features and documentation may change as the project evolves.
 
-# 📄 License
+📄 License
 
 MIT
